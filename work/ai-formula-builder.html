@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Formula Builder · Amsavarathan K</title>
+  <meta name="description" content="Letting Kissflow users describe business logic in plain language and have AI write the formula.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="../assets/fonts/charter-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Amsavarathan K, home"><svg class="cmpA brand-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g class="cmpA-dial"><line class="cmpA-n" x1="50.00" y1="9.00" x2="50.00" y2="2.50"></line><line class="cmpA-t" x1="91.00" y1="50.00" x2="97.50" y2="50.00"></line><line class="cmpA-t" x1="50.00" y1="91.00" x2="50.00" y2="97.50"></line><line class="cmpA-t" x1="9.00" y1="50.00" x2="2.50" y2="50.00"></line></g><g class="cmpA-needle"><svg x="4.95" y="17.09" width="70.00" height="70.00" viewBox="0 0 100 100" overflow="visible"><defs><linearGradient id="cmpAw" gradientUnits="userSpaceOnUse" x1="85.8" y1="7.0" x2="29.1" y2="57.7"><stop offset="0" stop-color="#FF8F86"></stop><stop offset="1" stop-color="#E0353F"></stop></linearGradient><linearGradient id="cmpAl" gradientUnits="userSpaceOnUse" x1="0" y1="7.0" x2="0" y2="93.0"><stop offset="0" stop-color="#6FA3FF"></stop><stop offset="1" stop-color="#3D78EE"></stop></linearGradient><radialGradient id="cmpAg" gradientUnits="userSpaceOnUse" cx="66.3" cy="44.2" r="17.2"><stop offset="0" stop-color="#FF8F86" stop-opacity="0.4"></stop><stop offset="1" stop-color="#FF8F86" stop-opacity="0"></stop></radialGradient><linearGradient id="cmpAs" gradientUnits="userSpaceOnUse" x1="64.3" y1="0" x2="85.8" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.2"></stop></linearGradient><linearGradient id="cmpAe" gradientUnits="userSpaceOnUse" x1="0" y1="10.0" x2="0" y2="93.0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"></stop><stop offset="0.25" stop-color="#FFFFFF" stop-opacity="0.8"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.1"></stop></linearGradient><clipPath id="cmpAc"><path d="M85.78 7.00 L85.78 87.81 A2.15 2.15 0 0 1 82.11 89.33 L66.48 73.70 A7.52 7.52 0 0 1 64.28 68.38 L64.28 47.17 Z"></path></clipPath><filter id="cmpAd" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"></feGaussianBlur></filter></defs><path d="M85.78 7.00 L18.54 51.83 A2.15 2.15 0 0 0 19.31 55.72 L40.98 60.06 A7.52 7.52 0 0 0 46.63 58.94 L64.28 47.17 Z" fill="#C2303A" opacity="0.18" transform="translate(0 3)" filter="url(#cmpAd)"></path><path d="M85.78 7.00 L18.54 51.83 A2.15 2.15 0 0 0 19.31 55.72 L40.98 60.06 A7.52 7.52 0 0 0 46.63 58.94 L64.28 47.17 Z" fill="url(#cmpAw)"></path><path d="M85.78 7.00 L85.78 87.81 A2.15 2.15 0 0 1 82.11 89.33 L66.48 73.70 A7.52 7.52 0 0 1 64.28 68.38 L64.28 47.17 Z" fill="url(#cmpAl)"></path><g clip-path="url(#cmpAc)"><path d="M85.78 7.00 L85.78 87.81 A2.15 2.15 0 0 1 82.11 89.33 L66.48 73.70 A7.52 7.52 0 0 1 64.28 68.38 L64.28 47.17 Z" fill="url(#cmpAg)"></path><path d="M85.78 7.00 L85.78 87.81 A2.15 2.15 0 0 1 82.11 89.33 L66.48 73.70 A7.52 7.52 0 0 1 64.28 68.38 L64.28 47.17 Z" fill="url(#cmpAs)"></path><path d="M85.3 13.0 L85.3 91.0" stroke="url(#cmpAe)" stroke-width="0.9" fill="none"></path></g></svg></g></svg></a>
+      <nav class="nav" aria-label="Main">
+        <a href="../#work">Work</a>
+        <a href="../about.html">About</a>
+        <a class="hide-sm" href="../#contact">Contact</a>
+        <a class="btn-nav" href="../Amsavarathan_K_Resume.pdf">Resume ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="cs-head">
+        <a class="back" href="../#work"><span class="arr">←</span> All work</a>
+        <span class="label">Kissflow</span>
+        <h1>Reimagining the Formula Builder with AI</h1>
+        <p class="lede">What if users could simply express the business intent in natural language, and the system writes the logic?</p>
+        <dl class="props">
+        <div><dt>Role</dt><dd>Product design, end to end</dd></div>
+        <div><dt>Team</dt><dd>PM, Engineering, CS &amp; Professional Services</dd></div>
+        <div><dt>Platform</dt><dd>Web · Kissflow Form builder</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="wrap cs-cover">
+      <div class="cover cover-wide purple"><img class="shot" src="../assets/img/covers/afb-builder.webp" alt="AI Formula Builder: the formula builder with a formula in the top pane and a plain-language prompt in the bottom pane." width="1800" height="1017"></div>
+    </div>
+
+    <div class="wrap">
+      <aside class="glance" aria-label="At a glance">
+        <span class="label">At a glance</span>
+        <dl>
+          <div><dt>Problem</dt><dd>The formula builder expected users to “think like a system”: learn platform-specific syntax and go through trial and error. The learning curve was steep, especially for citizen developers.</dd></div>
+          <div><dt>Solution</dt><dd>An AI-first, dual-pane editor. Describe the logic in plain language and get the formula, or type a formula and get its plain-English explanation, with auto evaluation.</dd></div>
+          <div><dt>Outcome</dt><dd><strong>42% fewer</strong> formula-related support tickets than the previous quarter, and <strong>76% of users</strong> generated formulas through AI.</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <div class="wrap cs-body">
+      <section class="cs-section">
+        <p class="sec-label"><span class="n">01</span></p>
+        <h2>Context</h2>
+        <div class="prose">
+          <p>Kissflow’s low-code/no-code platform empowers both business users(Citizen developers) and IT developers to build business solutions such as Inventory Management, HRMS, Procurement, etc.</p>
+          <p>A key enabler of this is the <strong>Formula Builder.</strong> This powerful tool lets users create spreadsheet-like expressions to automate workflows, validate data, and write decision logic, all without writing complex code.</p>
+          <p>However, while it eliminates traditional coding, it introduces a <strong>new layer of complexity.</strong> Users must understand the dynamics of expressions, learn platform-specific syntax, and go through a time-consuming trial-and-error process.</p>
+          <p>The learning curve remained steep, especially for citizen developers. Even technical users face friction when interpreting or debugging existing formulas.</p>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <p class="sec-label"><span class="n">02</span></p>
+        <h2>Product vision</h2>
+        <div class="prose">
+          <p>Kissflow’s broader product vision is <strong>to bridge human intent with system logic, without requiring deep technical expertise.</strong> We constantly aim to empower business users to build and iterate on applications independently.</p>
+          <p class="quote">“If it’s easy for business users, it’s frictionless for developers.”</p>
+          <h3>Goal of this feature</h3>
+          <p>To further our product vision, we decided to enable users to describe their business logic in plain language and let AI translate that intent into valid platform expressions.</p>
+          <div class="callout"><p><strong>Formula Builder → AI Formula Builder</strong></p></div>
+          <p>This would:</p>
+          <ul>
+            <li>Eliminate the need to manually learn syntax</li>
+            <li>Free users from manually structuring complex logic</li>
+            <li>Reduce errors</li>
+            <li>Speed up development</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <p class="sec-label"><span class="n">03</span> Research</p>
+        <h2>Validating our feature’s goal</h2>
+        <div class="prose">
+          <h3>1. Analyzed formula-related tickets and customers’ existing formulas</h3>
+          <p>We analyzed the support tickets and queries from customers regarding formula support within our community. The ticket count indicated that a lot of our users are struggling to get their formulas tidy.</p>
+        </div>
+        <figure><img src="../assets/img/ai-formula-builder/tickets.png" alt="Formula-related support tickets and community queries." loading="lazy"></figure>
+        <div class="prose"><p>Additionally, we exported some of our customers’ formulas to understand the complexity of the logical expressions they handle and how efficiently they construct them.</p></div>
+        <figure><img src="../assets/img/ai-formula-builder/customer-formulas.png" alt="Examples of complex formulas exported from customer accounts." loading="lazy"></figure>
+        <div class="prose">
+          <h3>2. Spoke with customer-facing teams</h3>
+          <p>Discussed with Customer Support and Professional Services teams (who help implement customer solutions) to understand what struggles the users are facing while creating formulas. And we closely monitored how our internal teams create and evaluate formulas. Through which we have derived the user pain points</p>
+
+          <h3>User pain-points</h3>
+          <p class="muted">Uncovered through interviews with customer-facing teams, analysis of support tickets, and usability observations</p>
+          <div class="duo">
+            <div class="box"><span class="label">For citizen developers</span>
+              <ul>
+            <li>Mental block (Thinking they can’t write formulas as it is more technical)</li>
+            <li>Difficulty structuring expressions</li>
+            <li>Inability to resolve errors</li>
+            <li>Lost time and confidence during trial-and-error cycles</li>
+          </ul></div>
+            <div class="box"><span class="label">For technical developers</span>
+              <ul>
+            <li>Hard to understand others’ formulas</li>
+            <li>Inconsistencies in syntax across platforms</li>
+            <li>Constructing, evaluating, and debugging take time</li>
+          </ul></div>
+          </div>
+          <div class="callout">
+            <p><strong>Insight</strong></p>
+            <p>The current formula builder still expected the users to “think like a system” and that limited how quickly and confidently they could build.</p>
+          </div>
+
+          <h3>3. Strategic alignment</h3>
+          <p>We then consulted with our Product Leadership team to ensure strategic alignment. This helped us gather insights into what we are trying to solve.</p>
+          <h3>Goal alignment</h3>
+          <div class="duo">
+            <div class="box tint"><span class="label">01 · Business goals</span>
+              <ul>
+            <li>Increase adoption by empowering non-technical (business) users</li>
+            <li>Reduce dependency on support and professional services for formula-related issues</li>
+          </ul></div>
+            <div class="box tint"><span class="label">02 · User goals</span>
+              <ul>
+            <li>Feel confident and self-sufficient while implementing business rules without much technical expertise</li>
+          </ul></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <p class="sec-label"><span class="n">04</span> Solution</p>
+        <h2>Solutioning</h2>
+        <div class="prose">
+          <p>The fundamental question we derived from the start of this feature:</p>
+          <p class="quote">What if users could simply express intent in natural language, and the system writes the logic?</p>
+          <p>That triggered us to choose AI as the solution. Additionally, this vision closely aligned with our broader product strategy to evolve Kissflow into an <strong>AI-first platform</strong>. A platform where:</p>
+          <div class="callout"><p><strong>Users focus on what they want to achieve, and AI handles the how</strong></p></div>
+
+          <h3>Early AI-Driven Ideas</h3>
+          <p>My PM and I brainstormed and came up with the list of AI-powered enhancements that solve all the user’s pain points and increase adoption.</p>
+        </div>
+        <figure class=narrow><img src="../assets/img/ai-formula-builder/early-ideas.png" alt="List of early AI-powered enhancement ideas." loading="lazy"></figure>
+        <div class="prose">
+          <p>We presented our initial hypothesis to our Product Management and Engineering team at the team-level review meeting. And the reactions were extremely positive. But due to the engineering resources, we have narrowed the initial release to:</p>
+          <h3>Final scope for v1</h3>
+        </div>
+        <figure class=narrow><img src="../assets/img/ai-formula-builder/v1-scope.png" alt="Final scope for version 1." loading="lazy"></figure>
+        <div class="prose">
+          <h3>Ideation &amp; Solution direction</h3>
+          <p>Throughout the ideation phase, I explored multiple variations of the AI-driven experience. Working closely with my PM, we:</p>
+          <ul>
+            <li>Facilitated brainstorming sessions to align solutions with business needs</li>
+            <li>Prototyped different input/output models</li>
+            <li>Tested internally with customer-facing teams</li>
+            <li>Iterated based on usability findings</li>
+          </ul>
+          <h3>A glimpse of our workspace</h3>
+          <p>Throughout the ideation phase, I explored multiple variations of the AI-driven experience. Some of our initially iterated versions are:</p>
+        </div>
+        <figure><img src="../assets/img/ai-formula-builder/workspace.png" alt="Figma workspace with explored variations." loading="lazy"></figure>
+
+        <div class="prose">
+          <span class="step">Iteration 01</span>
+          <h3>Iteration 1 (AI assist)</h3>
+          <p>We introduced AI as an on-demand trigger. This allows users to prompt and get the desired formula directly into the builder.</p>
+        </div>
+        <figure><video src="../assets/img/ai-formula-builder/iteration-1.mp4" poster="../assets/img/ai-formula-builder/iteration-1-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Iteration 1: AI as an on-demand trigger inside the formula builder."></video></figure>
+        <div class="prose">
+          <h4>Learnings</h4>
+          <ul>
+            <li>In the usability testing, users were able to complete tasks smoothly through the happy path.</li>
+            <li>But we felt that, instead of <strong>“calling AI to write formulas”</strong>, why not land users inside the <strong>AI by default</strong>?</li>
+          </ul>
+
+          <span class="step">Iteration 02</span>
+          <h3>Iteration 2 (English only)</h3>
+          <p>We made an optional formula version where users can only prompt and forget about the formula generation. If needed, they can go and see the logic. They can’t directly write formulas.</p>
+        </div>
+        <figure><img src="../assets/img/ai-formula-builder/iteration-2.png" alt="Iteration 2: prompt-only builder with the formula hidden." loading="lazy"></figure>
+        <div class="prose">
+          <h4>Takeaways:</h4>
+          <ul>
+            <li>We felt that we tried to <strong>disrupt</strong> so many things at once. We saved this version for future evolution.</li>
+            <li>Not having a formula generation will motivate users to prompt logics that cannot be translated into expressions.</li>
+            <li>So, we might have to change our core logic engine from expressions to actual JS code. Which will then affect the users who are comfortable with expressions but not code.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <p class="sec-label"><span class="n">05</span></p>
+        <h2>Final design (Dual pane editor)</h2>
+        <div class="prose">
+          <p>Based on our iterations, we decided that one thing is clear: not to disrupt too much and have AI as a default landing. Which was closely aligned with our “AI first strategy,” and based on feedback, our leadership team was inclined towards this approach too.</p>
+          <div class="callout"><p><strong>The solution:</strong> Intuitive dual-pane editor, inspired by the Google translate</p></div>
+          <h3>Dual-pane Editor</h3>
+          <ul>
+            <li><strong>Bottom Pane</strong>: Users will be landed here by default, and they can prompt what they want in natural language.</li>
+            <li><strong>Top Pane:</strong> Translated formula from the user's prompt will be displayed here.</li>
+          </ul>
+        </div>
+        <figure><video src="../assets/img/ai-formula-builder/dual-pane.mp4" poster="../assets/img/ai-formula-builder/dual-pane-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Dual-pane editor: a prompt in the bottom pane generates the formula in the top pane."></video></figure>
+        <div class="prose">
+          <h3>Bi-directional edit</h3>
+          <ul>
+            <li>The users can type the formulas directly in the top editor if they prefer. The formula’s plain-English explanation will be auto-generated in the bottom pane.</li>
+            <li>This reverse translation is a game-changer. It removes the need to “decipher” complex formulas.</li>
+            <li>We opted for <strong>trigger-based</strong> generation rather than real-time AI calls. This helped reduce API usage and gave users more control over when and how the formula is created.</li>
+          </ul>
+        </div>
+        <figure><video src="../assets/img/ai-formula-builder/bidirectional.mp4" poster="../assets/img/ai-formula-builder/bidirectional-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Typing a formula generates its plain-English explanation."></video></figure>
+        <div class="prose">
+          <h3>Auto Evaluation</h3>
+          <p>The smart evaluation instantly generates sample inputs and outputs for the generated formula, helping users understand if the logic is correct, without needing to set up test data manually.</p>
+        </div>
+        <figure><video src="../assets/img/ai-formula-builder/auto-evaluation.mp4" poster="../assets/img/ai-formula-builder/auto-evaluation-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Auto evaluation showing sample inputs and outputs for a formula."></video></figure>
+      </section>
+
+      <section class="cs-section">
+        <p class="sec-label"><span class="n">06</span></p>
+        <h2>Usability testing</h2>
+        <div class="prose">
+          <p>To validate this new approach, we ran usability tests with a diverse group:</p>
+          <ul>
+            <li>Customer-facing teams (professional services, support)</li>
+            <li>Business leaders like HR managers (citizen developers)</li>
+            <li>Non-technical users from across departments</li>
+          </ul>
+          <p>We shared an interactive Figma prototype and watched closely: where they clicked, how they explored, where they hesitated.</p>
+          <h3>How we tested</h3>
+          <h4>We asked open-ended questions:</h4>
+          <ul>
+            <li>“What do you think this screen does?”</li>
+            <li>“What will you try to do next?”</li>
+            <li>“Can you describe what’s happening here?”</li>
+          </ul>
+          <h4>We also gave them tasks:</h4>
+          <ul>
+            <li>Create a formula like: “If age is less than 18, show ‘You are a minor.’”</li>
+            <li>Add logics on top of like: “If age is between 18 and 25, show ‘You’re a youth.’”</li>
+            <li>For advanced users, we asked them to tweak the formula manually.</li>
+          </ul>
+          <h4>What we observed</h4>
+          <ul>
+            <li>Most users intuitively started with the AI prompt — they didn’t need instructions.</li>
+            <li>They were able to complete tasks smoothly, even when switching between prompts and formulas.</li>
+            <li>The evaluation feature added an extra layer of clarity, especially for non-technical users who weren’t sure if the formula “worked.”</li>
+          </ul>
+          <h4>Results</h4>
+          <ul class="check">
+            <li>All users completed the tasks successfully</li>
+            <li>Positive feedback from both technical and non-technical testers</li>
+            <li>5/6 testers said they’d prefer using this over writing formulas manually. (Few were concerned about AI replacing their jobs😅)</li>
+            <li>One consultant remarked: “This could save hours in large workflows.”</li>
+          </ul>
+          <p>This round of validation confirmed our core assumption: a dual-pane, AI-first formula builder makes the experience easier, faster, and more accessible, without sacrificing flexibility.</p>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <p class="sec-label"><span class="n">07</span></p>
+        <h2>Impacts</h2>
+        <div class="big-stats">
+          <div class="big-stat"><span class="num">42%</span><p>decrease in formula-related support tickets (compared to the previous quarter)</p></div>
+          <div class="big-stat"><span class="num">76%</span><p>of users successfully generated formulas through AI</p></div>
+        </div>
+        <div class="prose"><h4>Quantitative Impact</h4><p class="muted">Tracked through the Internal CS board, Live sessions, and Redash</p></div>
+        <div class="prose stats" style="margin-top:32px">
+          <div class="stat">
+            <h4>Qualitative Feedback</h4>
+            <p class="muted">Gathered through direct conversations with customer-facing teams.</p>
+            <p>Non-technical users expressed increased confidence in using the formula builder</p>
+            <p>Observed users create formulas faster with less trial-and-error.</p>
+            <p>Users reported that comprehension of others’ formulas became easier</p>
+          </div>
+          <div class="stat">
+            <h4>Business Impact</h4>
+            <p>Encouraged business user autonomy and adoption</p>
+            <p>Enabled Professional Services to accelerate implementation cycles</p>
+            <p>Aligned tightly with our company’s AI-first strategy and roadmap</p>
+          </div>
+        </div>
+        <div class="prose"><h3>Customer quotes</h3><p class="muted">This was taken from our community platform</p></div>
+        <figure class=narrow><img src="../assets/img/ai-formula-builder/customer-quotes.png" alt="Customer comments about the AI Formula Builder from the Kissflow community." loading="lazy"></figure>
+        <div class="prose"><h3>Internal feedback from across org</h3><p class="muted">This thread was taken from our feature release post in our internal Gchat</p></div>
+        <figure class=narrow><img src="../assets/img/ai-formula-builder/internal-feedback.png" alt="Internal chat thread reacting to the feature release." loading="lazy"></figure>
+      </section>
+    </div>
+
+    <nav class="wrap cs-next" aria-label="Next">
+      <a class="next-card" href="workflow-simulation.html">
+        <div>
+          <span class="label">Next case study</span>
+          <h3>Workflow simulation</h3>
+          <p>Letting developers test a workflow the way end users will use it, before it goes live.</p>
+          <span class="go">Read case study <span class="arr">→</span></span>
+        </div>
+        <div class="cover blue"><img class="shot" src="../assets/img/workflow-simulation/hero.png" alt="" width="1110" height="640"></div>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><span>© 2026 Amsavarathan K</span><span class="mono">Set in Charter, Inter &amp; JetBrains Mono</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>

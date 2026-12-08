@@ -1,0 +1,4 @@
+# GitHub Pages: serve the files as they are. Keep notes for editors out of the public site.
+exclude:
+  - README.md
+  - CLAUDE.md
