@@ -18,8 +18,9 @@ from the `main` branch of the `amsavarathan.github.io` repo (GitHub Pages, no bu
 2. Check it: render with headless Chrome and look at the screenshot, at desktop (1440px) and phone (390px).
    `google-chrome --headless=new --no-sandbox --hide-scrollbars --virtual-time-budget=6000 --window-size=1440,3000 --screenshot=out.png file:///path/index.html`
 3. If you copy files to Ams's Mac, verify them afterwards with `md5sum` on both sides. A stale copy was synced once.
-4. Commit to `main` with a clear message only when Ams says to publish.
-5. Do not delete his files: move retired assets to `~/Dev_ams/portfolio/_originals/` on the Mac.
+4. If you changed `style.css` or `site.js`, bump the `?v=` suffix on their links in every page (GitHub Pages caches them for 10 minutes).
+5. Commit to `main` with a clear message only when Ams says to publish.
+6. Do not delete his files: move retired assets to `~/Dev_ams/portfolio/_originals/` on the Mac.
 
 ## Design rules (agreed with Ams; keep them)
 - Small type overall: body 15px in case studies, 14px on the home page. Hero name clamp(30px, 3.2vw, 42px).
