@@ -12,6 +12,34 @@
   function onScrollHeader() { if (header) header.classList.toggle("scrolled", window.scrollY > 8); }
   window.addEventListener("scroll", onScrollHeader, { passive: true }); onScrollHeader();
 
+  /* ---------- Links to the page you are on: scroll to top, don't reload ---------- */
+  function norm(path) { return path.replace(/index\.html$/, "").replace(/\/$/, ""); }
+  document.querySelectorAll(".site-header a[href]").forEach(function (a) {
+    if (a.target === "_blank") return;
+    a.addEventListener("click", function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+      if (!a.hash && a.origin === location.origin && norm(a.pathname) === norm(location.pathname)) {
+        e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    });
+  });
+
+  /* ---------- Logo: keep the compass state after a click until the pointer moves ---------- */
+  var brand = document.querySelector(".brand"), root = document.documentElement;
+  if (brand) {
+    brand.addEventListener("click", function () { try { sessionStorage.setItem("cmpAHeld", "1"); } catch (e) {} });
+    try { sessionStorage.removeItem("cmpAHeld"); } catch (e) {}
+    if (root.classList.contains("cmpA-held")) {
+      var release = function (e) {
+        if (e && e.type === "mousemove" && brand.contains(e.target)) return; // still over the logo: :hover takes over
+        root.classList.remove("cmpA-held");
+        ["mousemove", "touchstart", "scroll", "keydown"].forEach(function (t) { window.removeEventListener(t, release); });
+      };
+      brand.addEventListener("mouseleave", release);
+      ["mousemove", "touchstart", "scroll", "keydown"].forEach(function (t) { window.addEventListener(t, release, { passive: true }); });
+    }
+  }
+
   /* ---------- Popups (e.g. awards on the home page) ---------- */
   document.querySelectorAll("[data-dialog]").forEach(function (b) {
     var d = document.getElementById(b.getAttribute("data-dialog"));

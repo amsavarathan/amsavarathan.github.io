@@ -521,3 +521,14 @@ a.card:hover .tabs-loop { transform: translate(-50%, calc(-50% - 8px)) scale(1.0
 .brand:hover .cmpA-dial, .brand:focus-visible .cmpA-dial { opacity: 1; transform: scale(1); }
 .brand:hover .cmpA-needle, .brand:focus-visible .cmpA-needle { transform: translate(4px,0px) rotate(0deg); }
 @media (prefers-reduced-motion: reduce) { .cmpA-needle, .cmpA-dial { transition: opacity .2s ease; } }
+
+/* ---------- Page transitions (Chrome, Edge, Safari 18+; others just load) ---------- */
+@view-transition { navigation: auto; }
+.site-header { view-transition-name: site-header; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .28s; animation-timing-function: ease; }
+html { scrollbar-gutter: stable; }
+@media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }
+
+/* Logo keeps its compass state after a click until the pointer moves away (set in site.js) */
+.cmpA-held .brand .cmpA-dial { opacity: 1; transform: scale(1); }
+.cmpA-held .brand .cmpA-needle { transform: translate(4px,0px) rotate(0deg); }
