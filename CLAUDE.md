@@ -51,6 +51,9 @@ from the `main` branch of the `amsavarathan.github.io` repo (GitHub Pages, no bu
   portrait clips, `.right` to keep the right side in view), `.flush` (no padding, for his own recordings).
 - **Covers**: home cards use real screens on a tinted dotted background (`.cover.blue/purple/green/orange`).
   Adaptive tabs uses a looping tab-strip video (`.tabs-loop`).
+- **Analytics**: GoatCounter (dashboard amsavarathan.goatcounter.com, Ams's account). The `<script data-goatcounter>`
+  tag sits before `</head>` in every page, including `_template.html`; résumé links carry `data-goatcounter-click`.
+  It ignores file:// and localhost previews.
 - **Awards popup**: the "2 awards" link in the hero opens `<dialog id="awards-dialog">` (handled in `site.js`).
 - **Things I collect** (about page): intro and quote, then two equal cards full width, photos ~360px tall.
   The watch photo is rotated to landscape (`watches-land.webp`) and cropped to keep the glare out.
